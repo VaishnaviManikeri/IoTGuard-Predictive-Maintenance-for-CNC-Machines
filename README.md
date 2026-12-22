@@ -1,4 +1,6 @@
-# IoTGuard | Predictive maintenance for CNC machines
+# IoTGuard-Predictive-Maintenance-for-CNC-Machines
+
+## Predictive maintenance for CNC machines
 
 **Vaishnavi Manikeri** · Embed Square Solutions Pvt. Ltd. · AI/ML Full-Stack Assignment
 
