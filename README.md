@@ -10,6 +10,8 @@ IoTGuard uses 24 hourly observations of vibration, temperature and pressure to e
 
 Open **IoTGuard.html** in a browser. This standalone snapshot needs no server. Select High, click a machine, compare its sensor contributions and change the trend chart to pressure.
 
+Check the hosted demo: [IoTGuard dashboard](https://vaishnavimanikeri.github.io/IoTGuard-Predictive-Maintenance-for-CNC-Machines/IoTGuard.html).
+
 ![Dashboard](dashboard.png)
 
 ## Live demo without Docker
